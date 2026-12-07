@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mrjay80sbaby-tech.github.io/mc-design-guides/sitemap.xml
